@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f6eaea;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: #fff;
+  width: 350px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #d36c87;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.date {
+background: #cde59d;
+padding: 10px;
+border-radius: 12px;
+text-align: center;
+font-weight: 600;
+border-style: solid;
+border-width: 5px;
+border-color:#ffafc0;
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+color: white;
+}
+
+
+.progress {
+  width: 55%;
+  text-align: center;
+  margin-left: 63px;
+  margin-bottom: 15px;
+}
+
+.bar {
+  background: #eee;
+  height: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 5px 0;
+}
+
+.fill {
+  height: 100%;
+  width: 0%;
+  background: #e88aa5;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+button {
+  background: #e88aa5;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f9f1f1;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.check {
+  background: #AEC289;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete {
+  background: #CD4662;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+}
+
+.check:hover,
+.delete:hover {
+  opacity: 0.85;
+}
+
+.background {
+background: #cde59d;
+padding: 2px;
+border-radius: 12px;
+text-align: center;
+font-weight: 600;
+border-style: solid;
+border-width: 5px;
+border-color:#ffafc0;
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+color: white;
+margin:20px;
+margin-left: auto;
+margin-right: auto;
+}

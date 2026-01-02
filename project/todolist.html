@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cozy To Do List</title>
+  <link href="https://www.dafont.com/search.php?q=pixellari" rel="stylesheet">
+  <link rel="stylesheet" href="cssss.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>To-Do List</h2>
+
+  <div class="date">
+        <span class="line" id="weekday"></span>
+        <span class="line" id="day"></span>
+        <span class="line" id="month"></span>
+    </div>
+        <script>
+            const now = new Date();
+            const weekday = now.toLocaleDateString('en-US', { weekday: 'long' });
+            const day = now.getDate();
+            const month = now.toLocaleDateString('en-US', { month: 'long' });
+
+            document.getElementById('weekday').textContent = weekday;
+            document.getElementById('day').textContent = day;
+            document.getElementById('month').textContent = month;
+        </script>
+
+<div class="background">
+    <div class="progress">
+      <p>Progress:</p>
+      <div class="bar">
+        <div class="fill"></div>
+      </div>
+      <small><span id="done">0</span> / <span id="total">0</span> tasks done</small>
+    </div>
+</div>    
+  
+
+  <div class="input-area">
+    <input type="text" id="taskInput" placeholder="Input your task!">
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <ul id="taskList"></ul>
+</div>
+</body>
+
+<script src="javas.js"></script>
+</body>
+</html>
